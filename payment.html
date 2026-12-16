@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .payment-section {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .payment-method {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .payment-method label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 12px 0;
+        }
+
+        .payment-method input {
+            width: auto;
+            margin: 0;
+        }
+
+        .card-details {
+            display: flex;
+            gap: 15px;
+        }
+
+        .card-details div {
+            flex: 1;
+        }
+
+        .summary {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .summary p {
+            display: flex;
+            justify-content: space-between;
+            margin: 12px 0;
+        }
+
+        .total {
+            font-weight: bold;
+            font-size: 20px;
+            color: green;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .back {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Payment Page</h1>
+
+    <!-- Payment Methods -->
+    <div class="payment-section">
+        <h2>Select Payment Method</h2>
+
+        <div class="payment-method">
+
+            <label>
+                <input type="radio" name="payment" value="card" checked>
+                Credit / Debit Card
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="upi">
+                UPI Payment
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="netbanking">
+                Net Banking
+            </label>
+
+            <label>
+                <input type="radio" name="payment" value="cod">
+                Cash on Delivery
+            </label>
+
+        </div>
+    </div>
+
+    <!-- Card Details -->
+    <div class="payment-section">
+        <h2>Card Details</h2>
+
+        <form>
+
+            <label>Card Holder Name</label>
+            <input type="text" placeholder="Enter card holder name">
+
+            <label>Card Number</label>
+            <input type="text" placeholder="Enter card number">
+
+            <div class="card-details">
+
+                <div>
+                    <label>Expiry Date</label>
+                    <input type="text" placeholder="MM/YY">
+                </div>
+
+                <div>
+                    <label>CVV</label>
+                    <input type="password" placeholder="CVV">
+                </div>
+
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="payment-section summary">
+
+        <h2>Order Summary</h2>
+
+        <p>
+            <span>Product Price</span>
+            <span>₹1,999</span>
+        </p>
+
+        <p>
+            <span>Delivery Charges</span>
+            <span>₹50</span>
+        </p>
+
+        <hr>
+
+        <p class="total">
+            <span>Total Amount</span>
+            <span>₹2,049</span>
+        </p>
+
+    </div>
+
+    <button type="button">Pay Now</button>
+
+    <a href="order.html" class="back">Back to Order Page</a>
+
+</div>
+
+</body>
+</html>
